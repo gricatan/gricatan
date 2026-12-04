@@ -1,6 +1,6 @@
 # Luc Griffon
 
-Développeur Python back & infra · fondateur de [DevHub Community](https://devhub-community.fr/) · menuisier (Brevet de Maîtrise en cours)
+Développeur Python back & infra · fondateur de [DevHub Community](https://devhub-community.fr/)
 
 Je construis des services Python en production (bots, APIs, moteurs de calcul, plateforme d'hébergement) et je les exploite moi-même sur mon homelab Proxmox.
 
